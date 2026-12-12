@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.part
+*.dlstate.json
+*.gguf
+.venv/
